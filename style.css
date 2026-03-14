@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #121212;
+  color: white;
+}
+
+body.dark-mode .booking-card {
+  background: #1e1e1e;
+  color: white;
+}
+
+.hero {
+  height: 300px;
+  background: linear-gradient(135deg,#0d6efd,#6610f2);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.booking-card {
+  max-width: 700px;
+  margin: auto;
+  border-radius: 12px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.step {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+  0% {opacity:0; transform: translateY(20px);}
+  100% {opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+  0% {opacity:0;}
+  100% {opacity:1;}
+}
+
+/* Buttons */
+.btn {
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Modal */
+.modal-body {
+  font-size: 1.1rem;
+}
+
+/* Mode Toggle */
+.mode-toggle button {
+  border-radius: 50%;
+}
